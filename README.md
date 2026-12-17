@@ -94,7 +94,7 @@ infrastructure costs are not measured. Re-running replaces the measurement files
 ## Demo video and personal introduction
 
 A 66-second browser walkthrough with explicitly labelled synthetic English narration
-is available in the GitHub release assets when published. The narration transcript is
+is available in [the GitHub release](https://github.com/felipenobrg/llm-workflow-reliability-demo/releases/tag/v0.1.0). The narration transcript is
 [here](docs/demo-narration.txt). It demonstrates the reference, not my spoken English;
 an employer's personal video requires my own recording.
 
