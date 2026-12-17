@@ -91,6 +91,13 @@ infrastructure costs are not measured. Re-running replaces the measurement files
 - `docs/engineering-case.md`: production motivation, reference choices and limits.
 - `docs/personal-video-script.md`: optional first-person introduction for Felipe to record.
 
+## Demo video and personal introduction
+
+A 66-second browser walkthrough with explicitly labelled synthetic English narration
+is available in the GitHub release assets when published. The narration transcript is
+[here](docs/demo-narration.txt). It demonstrates the reference, not my spoken English;
+an employer's personal video requires my own recording.
+
 ## Why I built this
 
 My applied-AI work connects language models to real operational systems. A useful

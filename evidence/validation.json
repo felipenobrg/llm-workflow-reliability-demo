@@ -22,5 +22,12 @@
     "limits": "Reviewer did not run tests, QA or publication"
   },
   "dependency_audit": "No known vulnerabilities found in pinned development requirements",
-  "secret_scan": "No findings in current nonignored files; heuristic scan only"
+  "secret_scan": "No findings in current nonignored files; heuristic scan only",
+  "video": {
+    "duration_seconds": 66.4,
+    "video": "H264 1440x1000",
+    "audio": "AAC; generic Daniel system TTS, labelled synthetic",
+    "content": "Actual localhost browser interaction with synthetic fixtures; not a personal interview recording",
+    "verification": "ffprobe metadata and complete ffmpeg decode without errors"
+  }
 }
