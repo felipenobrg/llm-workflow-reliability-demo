@@ -1,0 +1,77 @@
+{
+  "recorded_at": "2026-12-17T17:52:01.357408+00:00",
+  "source_sha256": "37fafedba474eebbb5057928cf3173596a50a48beed79a9a96d8eb1b009cb9ae",
+  "dataset_sha256": "21c475c179de1741f192b1838b1f4340d4a9e9e203800cbad16e7fffb1174a99",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "sqlite": "3.53.1",
+    "fastapi": "0.168.2",
+    "starlette": "1.10.0"
+  },
+  "method": {
+    "repetitions_per_case": 20,
+    "case_count": 6,
+    "warmups_per_case": 1,
+    "transport": "In-process ASGI TestClient; no network",
+    "workflow_asgi_ms": "Complete scenario request, including disposable fixture creation and several engine actions",
+    "engine_step_ms": "Sum of measured engine actions inside each scenario; excludes fixture creation",
+    "p95": "Nearest rank on measured workflow requests"
+  },
+  "workflow_runs": 120,
+  "passed_workflow_runs": 120,
+  "deterministic_checks_passed": 540,
+  "live_model_calls": 0,
+  "external_provider_calls": 0,
+  "model_provider_cost_usd": 0,
+  "limits": [
+    "Not production latency, throughput, availability or LLM answer accuracy.",
+    "Zero model-provider cost reflects zero model invocations; machine/infrastructure cost is not measured.",
+    "Fixed synthetic cases, single local process and warm-up; no statistical generalization claimed."
+  ],
+  "scenarios": [
+    {
+      "id": "confirmed-order",
+      "runs": 20,
+      "p50_ms": 4.5473,
+      "p95_ms": 4.9038,
+      "max_ms": 4.9618
+    },
+    {
+      "id": "repeated-request",
+      "runs": 20,
+      "p50_ms": 5.0964,
+      "p95_ms": 5.4562,
+      "max_ms": 6.0627
+    },
+    {
+      "id": "tenant-boundary",
+      "runs": 20,
+      "p50_ms": 3.5346,
+      "p95_ms": 3.8202,
+      "max_ms": 3.9578
+    },
+    {
+      "id": "uncertain-result",
+      "runs": 20,
+      "p50_ms": 5.5841,
+      "p95_ms": 6.4421,
+      "max_ms": 11.0985
+    },
+    {
+      "id": "changed-cart",
+      "runs": 20,
+      "p50_ms": 4.9634,
+      "p95_ms": 5.4011,
+      "max_ms": 5.509
+    },
+    {
+      "id": "read-only-identity",
+      "runs": 20,
+      "p50_ms": 2.7504,
+      "p95_ms": 3.1253,
+      "max_ms": 3.166
+    }
+  ]
+}

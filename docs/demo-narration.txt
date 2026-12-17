@@ -1,0 +1,7 @@
+This is an independent backend reference by Felipe Nóbrega. The English narration is synthetic. The data and planner are scripted, and no live model or payment provider is called.
+A model proposes an action, but the backend owns identity, permissions, prices, and confirmation. A separate confirmation authorizes one order at the server's catalog price.
+Replaying the request returns the stored result. It does not create another order or repeat the simulated gateway.
+A tenant cannot act on another tenant's cart. A read-only identity cannot write, even when a result is cached.
+When the simulated downstream result is unknown, the workflow moves to human review. Automatic retries remain blocked, including requests with a different key.
+Changing the cart invalidates its old confirmation. The user must confirm the current version before checkout.
+The repository includes twenty-six tests and a repeatable benchmark across six synthetic scenarios. These checks measure backend rules, not model accuracy or production latency. The source and measurement limits are available on GitHub.

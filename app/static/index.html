@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A runnable reference demo of permissions, confirmation, durable idempotency and human review around LLM tool proposals.">
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css">
+  <title>Reliable tool execution — Felipe Nóbrega</title>
+</head>
+<body>
+<header><a href="/" class="name">Felipe Nóbrega<span>Applied AI &amp; backend engineering</span></a><span class="stack">Python / FastAPI / SQLite</span></header>
+<main>
+  <section class="opening"><div><p class="eyebrow">A runnable engineering reference</p><h1>Follow the decision.<br>Inspect the write.</h1></div><p class="intro">A model proposes an action. The backend checks identity, business rules and confirmation before changing state.</p></section>
+  <div class="notice"><span class="dot"></span><strong>Offline reference demo</strong><span>Synthetic data · Scripted planner · No live LLM or payment calls</span></div>
+  <section class="workspace" aria-label="Workflow demonstration">
+    <aside><h2>Choose a scenario</h2><div id="scenarios" aria-label="Available scenarios"></div><p class="aside-note">Each run starts with an isolated fixture. The trace and final state come from real backend execution.</p></aside>
+    <section class="execution" aria-labelledby="scenario-title">
+      <div class="execution-heading"><div><h2 id="scenario-title">Inspect a workflow</h2><p id="scenario-description">Choose a scenario to see the proposed action, backend decision and persisted outcome.</p></div><span id="run-status" role="status" aria-label="Scenario execution status" aria-live="polite">Ready</span></div>
+      <div id="error" role="alert" hidden></div>
+      <ol id="trace" aria-label="Execution trace"><li class="empty">The execution trace will appear here.</li></ol>
+      <div id="outcome" hidden><h3>Persisted outcome</h3><dl><div><dt>Orders</dt><dd><output id="orders" aria-label="Persisted order count">—</output></dd></div><div><dt>Simulated gateway attempts</dt><dd><output id="attempts" aria-label="Simulated gateway attempt count">—</output></dd></div><div><dt>Human review</dt><dd><output id="handoffs" aria-label="Human review queue count">—</output></dd></div><div><dt>Cart state</dt><dd><output id="cart-status" aria-label="Persisted cart state">—</output></dd></div></dl><p id="checks"></p></div>
+    </section>
+  </section>
+  <footer><span>Reference implementation by Felipe Nóbrega</span><a href="https://github.com/felipenobrg/llm-workflow-reliability-demo">Source &amp; reproducible evidence</a><details><summary>Scope and measurement limits</summary><p>This application is a separate reference implementation, not the private Delivery CRM. Public fixture identities are for localhost demonstration, not production authentication. Confirmation represents trusted customer input; a production channel must authenticate that input independently of the model. Timings describe local deterministic execution, not production latency or LLM quality. Unknown downstream outcomes are simulated; real integrations also need provider idempotency and reconciliation.</p></details></footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
